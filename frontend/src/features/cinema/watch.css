@@ -1,0 +1,50 @@
+.feature-actions .stream-watch,.movie-modal-actions .stream-watch {background:#e71637;color:white;border:0;box-shadow:0 4px 22px #ef163632}
+.feature-actions .stream-watch:hover {background:#ff2845}
+.feature-actions .watch-trailer {background:#ffffff24;box-shadow:none;border-color:#ffffff40}
+.feature-actions .watch-trailer:hover {background:#ffffff40;box-shadow:none}
+.watch-panel {padding:24px}
+.watch-panel header,.watch-panel header span,.watch-panel label,.stream-link,.watch-source,.watch-panel footer,.free-filter,.open-direct a {display:flex;align-items:center;gap:10px}
+.watch-panel header,.watch-panel label,.watch-panel footer {justify-content:space-between}
+.watch-panel header span {font-size:14px;color:#ff8f9c;font-weight:700}
+.watch-panel h2 {font:800 28px/1.24 var(--title);margin:12px 0 23px}
+.watch-panel small,.free-films small {font-size:13px;line-height:1.45;display:block;color:#b4adbc;font-weight:450}
+.watch-panel p,.free-films p {color:#ccc8cf;font-size:15px;line-height:1.6}
+.watch-panel select,.free-filter select {background:#212128;color:white;border:1px solid #ffffff30;padding:10px 13px;border-radius:8px;font-size:14px;min-width:0}
+.watch-panel label {margin-bottom:19px}
+.stream-link {padding:15px;border-radius:10px;background:#31202a;border:1px solid #ff667444;font-weight:700;margin-top:8px;line-height:1.4}
+.stream-link:hover {background:#502637}
+.stream-link>svg:first-child {color:#ff4961;flex:none}
+.stream-link>svg:last-child {margin-left:auto;flex:none}
+.watch-source {font-size:14px;font-weight:650;margin:18px 0 12px}
+.watch-source:hover,.watch-panel footer a:hover {text-decoration:underline}
+.watch-panel footer {border-top:1px solid #ffffff22;margin-top:22px;padding-top:18px;font-size:14px}
+.free-films {margin:32px 0 45px}
+.free-films>.shelf-header {justify-content:space-between;flex-wrap:wrap}
+.free-grid {display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px 16px;margin:15px 0}
+.free-grid article {min-width:0}
+.free-grid strong {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:750 16px var(--title);margin:11px 0 4px}
+.stream-art {display:grid;place-items:center;position:relative;aspect-ratio:2/3;overflow:hidden;border-radius:10px;background:linear-gradient(155deg,#50283c,#17171e);text-align:center;font:750 19px var(--title)}
+.stream-art>span {padding:8px}
+.stream-art img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform var(--smooth)}
+.stream-art:hover img {transform:scale(1.045)}
+.stream-art b {position:absolute;bottom:10px;left:8px;padding:5px 8px;border-radius:5px;background:#0b0b0fdf;color:#efffe6;font-size:12px}
+.free-grid .stream-link {background:transparent;border:0;padding:5px 0;font-size:13px;margin:0;color:#e8e5eb;gap:5px}
+.free-grid .stream-link small,.free-grid .stream-link svg:last-child {display:none}
+.free-grid .stream-link:hover,.open-direct a:hover {color:#ff7389}
+.free-grid .stream-link svg {width:13px}
+.free-films>small {margin-top:14px}
+.free-filter {max-width:100%}
+.open-direct {padding:12px 15px;border:1px solid #ffffff23;background:var(--panel);border-radius:10px;margin-bottom:20px}
+.open-direct summary {cursor:pointer}
+.open-direct div {display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.open-direct a {font-size:14px;background:#ffffff09;border-radius:8px;padding:10px}
+@media(max-width:1100px){.free-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:890px){.feature-actions .button.stream-watch,.feature-actions .watch-trailer,.feature-actions .more-info{padding-inline:11px;gap:6px}.feature-actions .more-info svg{display:none}}
+@media(max-width:760px){.free-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.free-grid strong{font-size:14px}}
+@media(max-width:690px){.feature-actions .watch-trailer svg{display:none}.feature-actions .button.stream-watch,.feature-actions .watch-trailer,.feature-actions .more-info{padding:0 7px;font-size:13px}.feature-actions{gap:6px}.watch-panel{padding:17px}.watch-panel h2{font-size:23px}}
+@media(max-width:520px){.free-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.free-filter select{flex:1;width:47%}.free-filter{width:100%}}
+@media(max-width:360px){.feature-actions .button.stream-watch svg{display:none}}
+
+.free-page .filter-bar .select-wrap {display:none}
+.free-page .filter-bar .search-field {flex:1 1 100%}
+.free-page .results-line,.free-page .movie-grid,.free-page .empty-state {display:none}

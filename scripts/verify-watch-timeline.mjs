@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { chooseLatest, correctionFor, projectPlayback } from '../shared/watchTimeline.ts';
+const host={filmId:'official-short',seconds:30,playing:true,serverTimeMs:1000,revision:8};
+assert.equal(projectPlayback(host,6000),35);
+assert.equal(projectPlayback({...host,playing:false},6000),30);
+assert.equal(projectPlayback(host,0),30);
+assert.deepEqual(correctionFor({filmId:null,seconds:0,playing:false},host,6000),{type:'load',filmId:'official-short',seconds:35,playing:true});
+assert.deepEqual(correctionFor({filmId:'official-short',seconds:34.5,playing:true},host,6000),{type:'none'});
+assert.deepEqual(correctionFor({filmId:'official-short',seconds:25,playing:true},host,6000),{type:'seek',seconds:35,playing:true});
+assert.deepEqual(correctionFor({filmId:'official-short',seconds:30,playing:true},{...host,playing:false},6000),{type:'play-state',playing:false});
+assert.equal(chooseLatest(host,{...host,revision:7,seconds:5}),host);
+assert.equal(projectPlayback(host,6000,32),32);
+console.log('PASS playback timeline: late joins, pauses, drift, end bounds, and stale events');

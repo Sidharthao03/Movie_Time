@@ -1,0 +1,53 @@
+{
+  "contract": "contract.md",
+  "targetViewports": [
+    "1440x900",
+    "390x844"
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "ArrowLeft changes the featured film. Escape returns focus to More Info. Ctrl+K accepts a typed query. Reduced motion still switches films."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Checked navigation and document widths from 320 to 1440 px. On mobile the poster track and prompt list scroll independently and the leaderboard vote column stays visible."
+  },
+  "contentStates": {
+    "loading": {
+      "status": "pass",
+      "evidence": "With the Dune image delayed, More Info remained visible in loading.jpg."
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "A nonsense query shows no matches and recovery guidance in empty.jpg."
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "Aborting the wide still loaded the matching local poster instead in fallback.jpg."
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "Aborting the Batman poster leaves a legible title and rating in fallback.jpg."
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "Saving Dune added it to the profile watchlist. Room creation, invite copying, chat, vote and search passed in isolated Chrome."
+    },
+    "permission": {
+      "status": "pass",
+      "evidence": "With no joined rooms the recommendation row opens the rooms directory in info.jpg."
+    }
+  },
+  "renderedEvidence": [
+    {
+      "viewport": "1440x900",
+      "artifact": "desktop.jpg",
+      "observation": "Six poster columns below a featured still. Controls are clear of the title and faces."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile.jpg",
+      "observation": "Watch, details and saved actions fit on one row above swipe controls and the next poster rail."
+    }
+  ]
+}

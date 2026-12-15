@@ -1,0 +1,44 @@
+{
+  "name": "movie-time",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n web,api -c cyan,magenta \"vite\" \"tsx watch backend/index.ts\"",
+    "api": "tsx watch backend/index.ts",
+    "start": "tsx backend/index.ts",
+    "build": "tsc -b && vite build",
+    "typecheck:api": "tsc -p tsconfig.server.json",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@vitejs/plugin-react": "latest",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^8.3.1",
+    "lucide-react": "latest",
+    "motion": "^15.0.2",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
+    "sql.js": "^1.17.0",
+    "typescript": "latest",
+    "vite": "latest",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/sql.js": "^1.16.1",
+    "concurrently": "^9.2.5",
+    "tsx": "^4.23.16"
+  }
+}

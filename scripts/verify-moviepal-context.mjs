@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { rememberMoviePal, resolveMoviePalPrompt } from '../shared/moviepalContext.ts';
+const titles=['Spirited Away','Get Out'];
+const history=[{role:'user',content:'Suggest Hindi horror movies.'},...Array.from({length:30},()=>({role:'assistant',content:'Here is an example.'}))];
+const m=rememberMoviePal(history,titles);
+assert.deepEqual(m,{genre:'horror',language:'Hindi'});
+assert.equal(resolveMoviePalPrompt('Show me more',m,titles).lookup,'Hindi horror films');
+assert.equal(resolveMoviePalPrompt('Who directed Spirited Away?',m,titles).lookup,'Who directed Spirited Away?');
+const movie=resolveMoviePalPrompt('I liked Spirited Away',m,titles).memory;
+assert.equal(resolveMoviePalPrompt('Tell me more about it',movie,titles).lookup,'Spirited Away film');
+assert.deepEqual(resolveMoviePalPrompt('No horror, try comedy',m,titles).memory,{genre:'comedy',language:'Hindi'});
+assert.deepEqual(resolveMoviePalPrompt('Forget my preferences',m,titles).memory,{});
+console.log('PASS keyless MoviePal context: older preferences, follow-ups, title references, preference changes and reset');

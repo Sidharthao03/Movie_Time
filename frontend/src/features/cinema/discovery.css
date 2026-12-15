@@ -1,0 +1,33 @@
+.discovery {margin-bottom:36px}
+.discovery>.movie-shelf:last-of-type {margin-bottom:12px}
+.discovery>small {color:var(--muted);font-size:12px}
+.collection-toggle {margin-left:auto;display:flex;align-items:center;gap:5px;color:#dcd9df;background:none;border:none;padding:0;font-size:14px;font-weight:600;min-height:36px}
+.collection-toggle:hover {color:white}
+.collection-grid {display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:22px var(--gap)}
+.discovery-poster {transition:transform var(--quick)}
+.discovery-poster:hover {transform:translateY(-4px)}
+.discovery-poster .poster-fallback {background:linear-gradient(155deg,#522e37,#17151d);font-size:16px}
+.discovery-poster .rating-chip .lucide-calendar-days {color:white}
+.discovery-details {position:relative;display:flex;align-items:center;padding:30px;gap:26px;background:linear-gradient(130deg,#2c1a22,#131318 55%)}
+.discovery-details>img {width:34%;aspect-ratio:2/3;object-fit:cover;border-radius:12px}
+.discovery-details>.cinema-icon {position:absolute;top:10px;right:10px;background:#0a0a0b95}
+.discovery-details h2 {font:800 clamp(26px,3vw,36px)/1.18 var(--title);letter-spacing:-.04em;margin:12px 12px 12px 0}
+.discovery-details p {color:#d7d4db;font-size:15px;line-height:1.55}
+.discovery-actions {display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.feature-controls .auto-control svg {width:15px;height:15px}
+@media(min-width:691px) and (max-width:970px){
+ .feature-controls {bottom:20px}
+ .feature-controls .round-control {width:36px;height:36px}
+ .feature-controls {gap:7px}
+}
+@media(max-width:690px){
+ .collection-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+ .collection-toggle {font-size:13px}
+ .discovery-details {flex-direction:column;gap:16px;align-items:flex-start;padding:22px}
+ .discovery-details>img {width:130px}
+ .discovery-details h2 {margin:7px 0}
+ .feature-controls {gap:7px}
+ .feature-index button {width:27px}
+}
+@media(max-width:520px){.collection-grid {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.discovery-poster:hover {transform:none}}

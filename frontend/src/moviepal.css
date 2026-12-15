@@ -1,0 +1,52 @@
+.moviepal-page .page-heading{margin-bottom:20px}
+.pal-shell{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:610px;max-height:calc(100vh - 185px);border:1px solid #302d36;border-radius:11px;overflow:hidden;background:#131218;box-shadow:0 18px 60px #0003}
+.pal-sidebar{background:linear-gradient(160deg,#1d1923,#15141a);border-right:1px solid #302c35;padding:18px 14px;display:flex;flex-direction:column}
+.pal-brand{display:flex;align-items:center;gap:10px;padding:4px 3px 17px;border-bottom:1px solid #302c35}.pal-avatar{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,#bf92f4,#8052b5);color:#20162b;display:grid;place-items:center}.pal-brand>div:nth-child(2){display:grid;gap:4px;flex:1}.pal-brand b{font:700 16px var(--title)}.pal-brand small{color:#a795bc;font-size:12px}.pal-status{width:7px;height:7px;border-radius:50%;background:#75d09b;box-shadow:0 0 8px #75d09b6e}.pal-status.offline{background:#d27e75;box-shadow:0 0 8px #d27e7566}
+.pal-sidebar-copy{padding:18px 4px 11px}.pal-sidebar-copy p{font-size:13px;color:#aaa4b0;line-height:1.6;margin:7px 0 0}.pal-prompt-list{display:grid;gap:7px}.pal-prompt-list button{display:grid;grid-template-columns:15px 1fr 14px;align-items:center;gap:6px;text-align:left;background:#211e27;border:1px solid #35303d;border-radius:7px;color:#d2cbd7;padding:9px;font-size:12px;line-height:1.45}.pal-prompt-list button:hover{border-color:#80639e;background:#28212f}.pal-prompt-list button svg:first-child{color:#c29aed}.pal-prompt-list button svg:last-child{color:#817a88}.pal-privacy{margin-top:auto;padding:10px 8px;border:1px solid #302b35;background:#18161d;border-radius:7px;display:flex;gap:7px;color:#99929f;font-size:11px;line-height:1.55}.pal-privacy svg{color:#b48cdb;flex:none}
+.pal-chat{display:flex;flex-direction:column;min-width:0;min-height:0}.pal-chat-head{height:66px;padding:0 19px;border-bottom:1px solid #2a2730;display:flex;align-items:center;justify-content:space-between;flex:none}.pal-chat-head h2{font:700 15px var(--title);margin:4px 0 0}.pal-clear{border:1px solid #39343f;background:#211f26;color:#c5becb;border-radius:5px;padding:6px 9px;font-size:12px}.pal-thread{flex:1;min-height:220px;overflow:auto;padding:17px 20px;display:flex;flex-direction:column;gap:17px;scrollbar-width:thin;scrollbar-color:#453d4b transparent}.pal-message{display:flex;gap:9px;align-items:flex-start;max-width:800px}.pal-message.user{align-self:flex-end;flex-direction:row-reverse}.pal-message-avatar{width:27px;height:27px;flex:none;display:grid;place-items:center;border-radius:8px;background:#30263a;color:#c9a2f1}.pal-message.user .pal-message-avatar{border-radius:50%;background:#634b5a;color:#f7dce5;font-size:11px;font-weight:700}.pal-message-body{min-width:0;max-width:calc(100% - 36px)}.pal-byline{display:flex;align-items:center;gap:8px;font-weight:700;font-size:12px;color:#e4dee8;margin:1px 0 6px}.pal-byline small{color:#827c88;font-size:11px;font-weight:400}.pal-message.user .pal-byline{justify-content:flex-end}.pal-message-body>p{background:#1b1920;border:1px solid #2f2c34;border-radius:2px 9px 9px 9px;color:#d2ccd6;font-size:13px;line-height:1.7;white-space:pre-wrap;padding:10px 12px;margin:0}.pal-message.user .pal-message-body>p{background:#2a2133;border-color:#473654;border-radius:9px 2px 9px 9px;color:#eee4f7}
+.pal-recs{display:grid;gap:5px;margin-top:6px}.pal-rec{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#201d25;border:1px solid #36313d;border-radius:6px;text-align:left;padding:8px 10px}.pal-rec:hover{border-color:#80639e}.pal-rec>span{display:grid;gap:4px}.pal-rec b{font-size:12px;color:#e4dce9}.pal-rec small{font-size:11px;color:#a59da9}.pal-rec svg{color:#b18ad5}.pal-sources{margin-top:9px;display:grid;gap:5px}.pal-sources>.eyebrow{display:flex;align-items:center;gap:5px;margin:0 0 2px;color:#a78bc4;font-size:11px}.pal-sources>a{display:grid;grid-template-columns:1fr 14px;align-items:center;gap:3px 8px;border:1px solid #302d35;background:#19171e;border-radius:6px;padding:7px 9px}.pal-sources>a b{font-size:11px;color:#d2c8db}.pal-sources>a small{grid-column:1;color:#948d99;font-size:11px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.pal-sources>a svg{grid-column:2;grid-row:1/3;color:#a88ac5}
+.pal-typing{display:flex;gap:4px;padding:10px 11px;background:#1b1920;border:1px solid #2f2c34;border-radius:2px 9px 9px 9px;width:max-content}.pal-typing i{width:5px;height:5px;border-radius:50%;background:#b690da;animation:palBounce 1s infinite ease-in-out}.pal-typing i:nth-child(2){animation-delay:.15s}.pal-typing i:nth-child(3){animation-delay:.3s}@keyframes palBounce{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-3px);opacity:1}}
+.pal-composer{border-top:1px solid #2b2830;padding:11px 13px 10px;background:#17151b;flex:none}.pal-composer textarea{width:100%;resize:vertical;min-height:53px;max-height:135px;border:1px solid #38343e;background:#201e25;color:#eee9f0;border-radius:7px;padding:10px;outline:none;font-size:13px;line-height:1.5}.pal-composer textarea:focus{border-color:#785a94}.pal-composer textarea::placeholder{color:#8b8591}.pal-composer>div{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:7px}.pal-composer>div>span{font-size:11px;color:#817b87;line-height:1.4}.pal-composer .button{padding:7px 10px;font-size:12px}.pal-mode-note{margin-top:9px;display:flex;align-items:center;gap:7px;font-size:12px;color:#99939e}.pal-mode-note svg{color:#b28bd8;flex:none}
+@media(max-width:760px){.pal-shell{grid-template-columns:1fr;max-height:none;min-height:calc(100vh - 235px)}.pal-sidebar{padding:12px;display:block;border-right:0;border-bottom:1px solid #302c35}.pal-brand{border-bottom:0;padding:2px 2px 8px}.pal-avatar{width:32px;height:32px}.pal-sidebar-copy{display:none}.pal-prompt-list{display:flex;overflow:auto;padding:4px 0 2px}.pal-prompt-list button{min-width:185px;font-size:11px;padding:7px}.pal-privacy{display:none}.pal-thread{min-height:260px;max-height:54vh;padding:13px}.pal-chat-head{height:57px;padding:0 13px}.pal-composer{padding:9px}.pal-mode-note{align-items:flex-start;line-height:1.5}.moviepal-page .page-heading{margin-bottom:14px}}
+
+/* Keep long prompts inside the scroller, including on narrow screens. */
+.pal-shell {border-radius:18px;grid-template-columns:minmax(235px,26%) minmax(0,1fr);min-height:590px;height:clamp(590px,100dvh - 320px,860px);max-height:none}
+.pal-sidebar {min-width:0;overflow:auto;background:linear-gradient(150deg,#251d30,#16151a 70%)}
+.pal-brand {gap:13px}
+.pal-brand b {font-size:19px}
+.pal-prompt-list button {border-radius:10px;font-size:13px;padding:12px;gap:10px;transition:background .18s,border-color .18s}
+.pal-prompt-list {margin-bottom:15px}
+.pal-chat-head h2 {font-size:17px}
+.pal-chat-head .eyebrow {font-size:10px}
+.pal-clear {padding:8px 13px;font-weight:650;border-radius:8px;white-space:nowrap}
+.pal-message {overflow-wrap:anywhere}
+.pal-byline {font-size:14px}
+.pal-byline small,.pal-composer>div>span,.pal-privacy,.pal-rec small {color:#aba5b6;font-size:12px}
+.pal-message-body>p {font-size:15px;line-height:1.55;border-radius:3px 14px 14px 14px;padding:13px 16px}
+.pal-rec {gap:12px;border-radius:10px;transition:background .18s}
+.pal-rec:hover {background:#2b2236}
+.pal-rec img {width:44px;height:66px;object-fit:cover;border-radius:6px}
+.pal-rec>span {flex:1}
+.pal-rec b,.pal-sources>a b {font-size:14px}
+.pal-rec svg {flex:none}
+.pal-sources>a {grid-template-columns:minmax(0,1fr) 14px}
+.pal-composer textarea {font-size:16px}
+.pal-thread {overscroll-behavior:contain}
+@media(max-width:760px) {
+ .pal-shell {grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:clamp(520px,100dvh - 270px,790px);min-height:0}
+ .pal-sidebar {overflow:hidden}
+ .pal-chat {min-width:0}
+ .pal-thread {min-height:0;max-height:none;padding:12px}
+ .pal-prompt-list {min-width:0;margin:0;scrollbar-width:thin;scroll-snap-type:x proximity}
+ .pal-prompt-list button {font-size:12px;min-width:215px;padding:8px;scroll-snap-align:start}
+ .pal-message {width:100%}
+ .pal-message-avatar,.pal-byline small,.pal-chat-head .eyebrow {display:none}
+ .pal-composer>div>span {font-size:11px}
+ .pal-message-body {max-width:100%}
+ .pal-message-body>p {font-size:14px;padding:10px}
+ .pal-chat-head {height:50px}
+ .pal-chat-head h2 {margin:0;font-size:15px}
+ .pal-composer textarea {height:50px;min-height:50px}
+ .pal-message.user {justify-content:flex-start}
+ .pal-mode-note {margin-top:13px}
+}

@@ -1,0 +1,20 @@
+MOVIE TIME
+
+Double-click Start Movie Time.cmd. Leave its window open.
+Open http://127.0.0.1:5185/ if the browser does not open automatically.
+Press Ctrl+C in the launcher window to stop the local server.
+
+This copy has its own database in %LOCALAPPDATA%\Movie Time\data.
+It starts with a fresh profile. The development copy keeps its own data.
+Your MoviePal chat history is saved in this browser on this address.
+
+Use the arrows or swipe to change featured films. Use + to save.
+Ctrl+K opens search. Use the profile menu for Friends & account.
+MoviePal can use Wikipedia and the bundled catalog without a paid AI key.
+For live catalog and provider listings, configure TMDB_API_KEY as a Windows
+environment variable before launching. Keep secrets out of synced folders.
+
+For development, see README.md. After editing the frontend run npm run build.
+On another PC install Node.js 22 or newer first. The launcher uses npm ci
+when dependencies are missing. An internet connection is required for setup,
+external videos, live catalog data and web lookups.

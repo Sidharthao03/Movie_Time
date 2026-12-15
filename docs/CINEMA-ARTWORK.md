@@ -1,0 +1,28 @@
+# Cinema artwork
+
+The featured stills and catalog posters are reference artwork for this local preview. Their respective owners retain the rights. Review usage rights before publishing.
+
+- [dune.jpg](https://wallpaperswide.com/download/zendaya_as_chani_timothee_chalamet_as_paul_atreides___dune_part_two_2_2024_movie-wallpaper-1920x1080.jpg)
+- [interstellar.jpg](https://image.tmdb.org/t/p/original/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg)
+- [spider.jpg](https://image.tmdb.org/t/p/w1280/4HodYYKEIsGOdinkGi2Ucz6X9i0.jpg)
+- [batman.jpg](https://images.hdqwalls.com/download/robert-pattinson-is-the-batman-ca-1920x1080.jpg)
+- [poster-1.jpg](https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg)
+- [poster-2.jpg](https://image.tmdb.org/t/p/w500/k3waqVXSnvCZWfJYNtdamTgTtTA.jpg)
+- [poster-3.jpg](https://image.tmdb.org/t/p/w500/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg)
+- [poster-4.jpg](https://image.tmdb.org/t/p/w500/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg)
+- [poster-5.jpg](https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg)
+- [poster-6.jpg](https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg)
+- [poster-7.jpg](https://image.tmdb.org/t/p/w500/v31MsWhF9WFh7Qooq6xSBbmJxoG.jpg)
+- [poster-8.jpg](https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg)
+- [poster-9.jpg](https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg)
+- [poster-10.jpg](https://www.impawards.com/intl/uk/tv/posters/everything_i_know_about_love.jpg)
+- [poster-11.jpg](https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg)
+- [poster-12.jpg](https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg)
+- [poster-13.jpg](https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg)
+- [poster-14.jpg](https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg)
+- [poster-15.jpg](https://image.tmdb.org/t/p/w500/nAU74GmpUk7t5iklEp3bufwDq4n.jpg)
+- [poster-16.jpg](https://image.tmdb.org/t/p/w500/clq4So9spa9cXk3MZy2iMdqkxP2.jpg)
+- [poster-17.jpg](https://image.tmdb.org/t/p/w500/62HCnUTziyWcpDaBO2i1DX17ljH.jpg)
+- [poster-18.jpg](https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg)
+- [poster-19.jpg](https://image.tmdb.org/t/p/w500/vuza0WqY239yBXOadKlGwJsZJFE.jpg)
+- [poster-20.jpg](https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg)

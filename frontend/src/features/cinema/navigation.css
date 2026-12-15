@@ -1,0 +1,137 @@
+/* Fixed navigation keeps the film artwork visible up to the top edge. */
+:root {
+  color-scheme: dark;
+  --bg: #0a0a0d;
+  --panel: #151519;
+  --panel2: #1c1c23;
+  --line: #303037;
+  --muted: #aaa9b3;
+  --muted2: #cdccd3;
+  --red: #ff2545;
+  --title: 'Manrope Variable', system-ui, sans-serif;
+  --gutter: clamp(24px,4.65vw,94px);
+  --nav-height: 82px;
+  --content-width: 1880px;
+  --quick: 180ms ease;
+  --smooth: 350ms cubic-bezier(.22,1,.36,1);
+  font-family: 'DM Sans Variable',system-ui,sans-serif;
+  background: var(--bg);
+  color:#fafafa;
+}
+html {scroll-padding-top: calc(var(--nav-height) + 16px)}
+:focus-visible {outline: 3px solid #ffd985;outline-offset:3px}
+button:disabled {cursor:default}
+::selection {background:#a31935;color:white}
+.cinema-nav {
+  position:fixed;
+  z-index:20;
+  inset:0 0 auto;
+  background:rgba(10,10,13,.94);
+  backdrop-filter:blur(20px);
+  box-shadow:0 1px #ffffff0d;
+  transition:background var(--smooth),box-shadow var(--smooth);
+}
+.cinema-nav.transparent {
+  background:transparent;
+  backdrop-filter:none;
+  box-shadow:none;
+}
+.nav-inner,.spotlight-inner,.home-feed {
+  width:100%;
+  max-width:var(--content-width);
+  margin:auto;
+  padding-inline:var(--gutter);
+}
+.nav-inner,.cinema-logo,.cinema-links,.nav-tools,.pal-link,.nav-create,.profile-toggle {
+  display:flex;
+  align-items:center;
+}
+.nav-inner {position:relative;height:var(--nav-height);gap:clamp(22px,3vw,56px)}
+.cinema-logo {flex:none;gap:8px;font:850 25px/1 var(--title);letter-spacing:-1.25px;color:#fff}
+.cinema-logo img {width:37px;display:block}
+.cinema-logo b {color:#ff334e;font-weight:inherit}
+.cinema-links {align-self:stretch;gap:clamp(17px,1.9vw,38px)}
+.cinema-links a {
+  position:relative;display:grid;align-items:center;white-space:nowrap;
+  color:#dddbde;font-size:clamp(13px,1.03vw,16px);font-weight:550;
+  height:100%;transition:color var(--quick);text-shadow:0 1px 12px #0009;
+}
+.cinema-links a:hover,.cinema-links a.active {color:#fff}
+.cinema-links a.active {font-weight:750}
+.active-line {
+  position:absolute;height:3px;bottom:calc(50% - 20px);inset-inline:1px;
+  border-radius:3px;background:var(--red);box-shadow:0 1px 9px #ff244c55;
+}
+.nav-tools {margin-left:auto;gap:clamp(13px,1.4vw,25px);white-space:nowrap}
+.cinema-icon,.nav-create,.profile-toggle,.cinema-popover button,.film-search button {
+  border:0;background:none;padding:0;
+}
+.cinema-icon {display:grid;place-items:center;width:40px;height:40px;border-radius:50%;transition:background var(--quick)}
+.cinema-icon:hover {background:#ffffff20}
+.mobile-toggle {display:none}
+.pal-link,.nav-create {gap:7px;font-size:14px;font-weight:650;transition:background var(--quick),color var(--quick);height:38px}
+.pal-link {color:#eee6ff}
+.pal-link svg {color:#ceabff;fill:#b78aff45;filter:drop-shadow(0 0 6px #b69aff88)}
+.pal-link:hover,.pal-link.active {color:#d5b7ff}
+.nav-create {background:#16151a66;border:1px solid #ffffff52;border-radius:9px;padding-inline:13px}
+.nav-create:hover {background:#ffffff29}
+.profile-toggle {gap:7px}
+.profile-toggle span {
+  display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;
+  background:linear-gradient(135deg,#a580fd,#613ebf);color:white;
+  border:1px solid #ffffff48;font-size:13px;font-weight:800;
+}
+.profile-toggle[aria-expanded="true"] svg {transform:rotate(180deg)}
+.cinema-popover {
+  position:absolute;right:var(--gutter);top:calc(100% - 4px);width:236px;padding:8px;
+  max-height:calc(100dvh - var(--nav-height) - 16px);overflow:auto;background:#19191efc;
+  border:1px solid #ffffff22;border-radius:15px;box-shadow:0 18px 60px #0009;
+}
+.cinema-popover a,.cinema-popover button,.menu-person {
+  display:flex;align-items:center;gap:10px;padding:12px;width:100%;border-radius:8px;
+  color:#dddce1;font-size:15px;font-weight:550;
+}
+.menu-person {display:grid;gap:3px;border-bottom:1px solid var(--line);border-radius:0;margin-bottom:4px;overflow-wrap:anywhere}
+.menu-person small {color:#b6b4c0}
+.cinema-popover :is(a,button):hover,.cinema-popover .active {background:#ffffff0d;color:white}
+.mobile-links {left:var(--gutter);right:auto;width:min(340px,calc(100% - 2 * var(--gutter)))}
+.mobile-links .active-line {display:none}
+.mobile-links a.active {box-shadow:inset 3px 0 var(--red)}
+.main-area {margin:0;padding-top:var(--nav-height)}
+.main-area.home-route {padding-top:0}
+@media(max-width:1250px) {
+  .nav-inner {gap:22px}
+  .cinema-links {gap:15px}
+  .nav-tools {gap:12px}
+  .nav-create {padding-inline:9px;font-size:13px}
+  .cinema-logo {font-size:22px}
+  .cinema-logo img {width:32px}
+}
+@media(max-width:1130px) {
+  .nav-create {display:none}
+  .cinema-links {gap:clamp(12px,1.6vw,19px)}
+}
+@media(max-width:970px) {
+  :root {--nav-height:70px}
+  .cinema-links {display:none}
+  .mobile-toggle {display:grid;margin-left:-8px}
+  .nav-inner {gap:14px}
+  .nav-create {display:flex}
+}
+@media(max-width:690px) {
+  :root {--gutter:20px;--nav-height:64px}
+  .nav-inner {gap:8px}
+  .nav-tools {gap:9px}
+  .cinema-logo {font-size:20px;letter-spacing:-1px;gap:5px}
+  .cinema-logo img {width:28px}
+  .nav-create,.pal-link span,.profile-toggle svg {display:none}
+  .nav-tools .pal-link,.profile-toggle {height:42px;min-width:36px;justify-content:center}
+  .pal-link svg {width:20px;height:20px}
+  .profile-toggle span {height:34px;width:34px;font-size:12px}
+}
+@media(max-width:375px) {
+  :root {--gutter:14px}
+  .nav-tools,.nav-inner {gap:4px}
+  .cinema-logo {font-size:18px}
+  .cinema-logo img {width:25px}
+}
